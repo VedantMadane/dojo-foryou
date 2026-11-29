@@ -103,3 +103,7 @@ dojo-foryou-v3/
 - **Degrade, don't fail**: a slow Pinecone query drops its source, not the feed.
 - **Transparent scorers now, learned ranker later**: every served list keeps each candidate's
   score parts; drop a learned `Scorer` into `scoring/` when there is enough to train on.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
